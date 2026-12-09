@@ -1,0 +1,11 @@
+name: "tool-code-floo"
+tool_command: "python"
+args:
+  - "-m"
+  - "src.tool.mcp_servers.python_server_floo"
+env:
+# Code execution environment configuration - these values will be loaded from the .env file at runtime
+  FLOO_KEY: "${oc.env:FLOO_KEY}"
+  LOGS_DIR: "./logs"
+  FLOO_APP_NAME: "miroflow"
+  DEFAULT_TIMEOUT: "1800"
